@@ -1,0 +1,18 @@
+# Ignorar datos pesados (GitHub no deja subir >100MB)
+data/
+*.csv
+
+# Ignorar entorno virtual (pesa mucho y es innecesario)
+.venv/
+env/
+venv/
+
+# Ignorar archivos de sistema de Mac
+.DS_Store
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar modelos muy pesados (Opcional, si tus .pkl pesan >100MB)
+# models/*.pkl
